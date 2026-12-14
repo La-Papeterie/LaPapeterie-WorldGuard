@@ -37,7 +37,7 @@
 - **Compatible WorldEdit** (optionnel) : s'il est installé, la sélection se fait comme avec le plugin : `//wand`, `//pos1`, `//pos2`, `//expand vert`... Les régions peuvent être des **cuboïdes** ou des **polygones** (`//sel poly`).
 - `/rg select` recharge une région dans votre sélection (WorldEdit ou `/rg pos1` / `/rg pos2`) (pour la modifier, la copier, la redéfinir...).
 - `/rg define spawn` crée la région ; vous en êtes **propriétaire**. Sans réglage, **seuls les membres peuvent construire** dedans.
-- **Propriétaires et membres** : des joueurs, ou des **rôles** de [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) (`r:moderateur`).
+- **Propriétaires et membres** : des joueurs, ou des **rôles** de [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) (`r:moderateur`).
 - **Priorités** pour les régions imbriquées (un magasin dans une ville...), et une **région globale** `__global__` par dimension.
 - **Flags** WorldGuard : `build`, `pvp`, `tnt`, `creeper-explosion`, `mob-spawning`, `fire-spread`, `entry`, `exit`, `greeting`, `farewell`, `chest-access`, `blocked-cmds`... (voir [la liste](#-flags)).
 - **Groupes** sur chaque flag, comme WorldGuard : `/rg flag spawn build -g nonmembers deny`.
@@ -71,7 +71,7 @@ Aucun bloc, objet ni paquet réseau ajouté : les joueurs n'ont rien à installe
 
 **Dans les deux cas**, optionnel :
 - [WorldEdit](https://modrinth.com/plugin/worldedit) 7.2.15+ pour sélectionner les zones avec ses outils (`//wand`, polygones...) ;
-- [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) pour gérer les permissions par rôles.
+- [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) pour gérer les permissions par rôles.
 
 ## 🎮 Prise en main
 
@@ -259,22 +259,21 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 |---|---|---|
 | [La Papeterie - ArchitectureCraft](https://github.com/Bready214/LaPapeterie-ArchitectureCraft) | Bready | Portage 1.20.1 d'ArchitectureCraft : toits, colonnes, arches, fenêtres, escaliers… |
 | [La Papeterie - Casino](https://github.com/Bready214/LaPapeterie-Casino) | Bready | Jetons de casino et caisse de change pour MineVegas Casino. |
-| [La Papeterie - CinemaTV](https://github.com/Bready214/LaPapeterie-CinemaTV) | Bready | Écrans de cinéma et télévisions avec un OS intégré et un navigateur web. |
+| [La Papeterie - Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | Bready | Téléphones, ordinateurs, télévisions et écrans de cinéma avec un vrai navigateur (ex-MinePhone et CinemaTV). |
 | [La Papeterie - ColonyLife](https://github.com/Bready214/LaPapeterie-ColonyLife) | Bready | Citoyens MineColonies vivants : discussions par IA, mémoire, affinité. |
 | [La Papeterie - EarthHudFix](https://github.com/Bready214/LaPapeterie-EarthHudFix) | Bready | Masque les lignes de debug d'Earth Platform quand l'écran F3 est fermé. |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
 | [La Papeterie - Electricity](https://github.com/Bready214/LaPapeterie-Electricity) | Bready | Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. |
-| [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
+| [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
 | [La Papeterie - FlenixRoads](https://github.com/Bready214/LaPapeterie-FlenixRoads) | Bready | Portage 1.20.1 de FlenixRoads : routes à hauteur variable, peintures au sol, trottoirs. |
 | [La Papeterie - MalisisDoors](https://github.com/Bready214/LaPapeterie-MalisisDoors) | Bready | Portage 1.20.1 de MalisisDoors : portes animées et coulissantes, rideaux, digicode… |
-| [La Papeterie - MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) | Bready | Téléphones fonctionnels : carte SIM, appels, messages, photos, store d'applications, MineChats. |
-| [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
-| [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
+| [La Papeterie - MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
+| [La Papeterie - NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
-| [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
-| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
-| [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
-| [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
+| [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
+| [La Papeterie - Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
+| [La Papeterie - WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
 ## 📄 Crédits et licence
 
@@ -286,7 +285,7 @@ Le principe des régions, des flags, des groupes et des priorités, ainsi que le
 
 Merci à eux ! 💛
 
-*La Papeterie - WorldGuard n'est ni affilié à EngineHub ni soutenu par EngineHub. Le code a été entièrement réécrit pour Forge et Fabric, sans réutiliser celui du plugin. Pour un problème avec ce mod, ouvrez une issue [ici](https://github.com/Yahiito/LaPapeterie-WorldGuard/issues), pas chez EngineHub.*
+*La Papeterie - WorldGuard n'est ni affilié à EngineHub ni soutenu par EngineHub. Le code a été entièrement réécrit pour Forge et Fabric, sans réutiliser celui du plugin. Pour un problème avec ce mod, ouvrez une issue [ici](https://github.com/La-Papeterie/LaPapeterie-WorldGuard/issues), pas chez EngineHub.*
 
 ### Licence
 
