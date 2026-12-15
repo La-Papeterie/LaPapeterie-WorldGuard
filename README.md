@@ -155,7 +155,7 @@ Groupes : `all` (défaut), `members`, `owners`, `nonmembers`, `nonowners`.
 | `mob-damage` | allow/deny | Les monstres blessent les joueurs. |
 | `fall-damage` | allow/deny | Dégâts de chute. |
 | `invincible` | allow/deny | `allow` = aucun dégât. |
-| `mob-spawning` | allow/deny | Apparition naturelle des créatures et cages. |
+| `mob-spawning` | allow/deny | Apparition naturelle des créatures et cages, patrouilles et renforts. Les créatures déjà présentes restent. |
 | `tnt` / `creeper-explosion` / `other-explosion` | allow/deny | Les explosions cassent les blocs. |
 | `mob-grief` / `enderman-grief` | allow/deny | Créatures qui modifient les blocs. Sous Fabric : seulement les explosions et les blocs posés ou cassés par un mod. |
 | `fire-spread` / `lava-fire` | allow/deny | Propagation du feu. |

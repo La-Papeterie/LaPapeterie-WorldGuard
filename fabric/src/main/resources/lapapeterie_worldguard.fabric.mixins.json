@@ -12,6 +12,7 @@
     "EntityMixin",
     "ServerLevelMixin",
     "MobMixin",
+    "MobSpawnTypeMixin",
     "ThrownPotionMixin",
     "ThrownEnderpearlMixin",
     "ChorusFruitItemMixin",
