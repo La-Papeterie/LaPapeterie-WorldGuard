@@ -2,6 +2,10 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 21/12/2026 - Documentation (Yahiito, avec Claude)
+
+- README : la suite présente La Papeterie - Quality of Life à la place des cinq mods réunis (Multimédia, PersoManager, Économie, Véhicules, Temps). Aucun changement de code.
+
 ## Reprise du journal (historique récent tiré de git)
 
 - 15/12/2026 - Yahiito : Version 1.1.2 : mob-spawning bloque enfin les zombies, squelettes, creepers et animaux (Fabric)
